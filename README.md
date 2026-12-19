@@ -1,4 +1,4 @@
-# Can a computer tell which gun fired a bullet casing?
+## Can a computer tell which gun fired a bullet casing?
 
 When a pistol fires, the empty brass casing is thrown back against the metal behind it, and that
 metal leaves a tiny pattern pressed into the casing. Because of small machining marks, every gun
@@ -14,7 +14,7 @@ neural network do it better than a simple classical method?**
 **Full write-up:** [REPORT.md](REPORT.md) has the methods, experiments, statistics and error
 analysis in the style of a short paper. This README is the plain-language version.
 
-## The short answer
+### The short answer
 
 | | Result |
 |---|---|
