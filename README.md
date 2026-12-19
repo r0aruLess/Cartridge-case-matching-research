@@ -72,6 +72,8 @@ doi:10.25380/iastate.19686297). NanoFocus uSurf confocal, 10x, 3.125 um per pixe
 Scans come as X3P files; filenames encode gun and shot (`TW05-03` is gun 5, shot 3).
 Gun 11 was added afterwards and is not part of the consecutive set.
 
+<img width="952" height="464" alt="image" src="https://github.com/user-attachments/assets/4f1bb60d-5230-4a86-9f43-dc3a4a4975a2" />
+
 I first tried the NIST site directly, but its bulk download failed with server errors
 after a few requests, so the figshare copy was used instead.
 
