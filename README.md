@@ -7,7 +7,7 @@ Two methods are compared on guns that were never seen in training:
 2) A Siamese ResNet-18.
 
 NOTE: This is a research exercise for my understanding of AI mapping, not casework evidence.
-NOTE 2: THIS README IS INCOMPLETE AND "TBD" Here means TO BE DETERMINED! this is an ongoing projects 
+NOTE 2: THIS README IS INCOMPLETE AND "TBD" Here means TO BE DETERMINED! this is an ongoing project
 
 ## Summary
 - Data: 95 confocal scans from 11 Ruger P95 pistol slides (10 consecutively manufactured,
