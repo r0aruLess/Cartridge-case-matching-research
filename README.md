@@ -74,8 +74,8 @@ Gun 11 was added afterwards and is not part of the consecutive set.
 
 <img width="952" height="464" alt="image" src="https://github.com/user-attachments/assets/4f1bb60d-5230-4a86-9f43-dc3a4a4975a2" />
 
-I first tried the NIST site directly, but its bulk download failed with server errors
-after a few requests, so the figshare copy was used instead.
+I first tried the NIST site directly (https://tsapps.nist.gov/nrbtd/), but its bulk download failed with server errors
+after a few requests, so the figshare copy was used instead (https://figshare.com/articles/dataset/Zemmels_et_al_2023_Cartridge_Case_Scans/19686297)
 
 ## Method
 
