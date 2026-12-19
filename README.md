@@ -1,6 +1,6 @@
 # gunmatch: matching cartridge cases to the gun that fired them
 In this project, we are given 3D surface scans of the breech-face impressions on two fired
-cartridge cases, decide whether the same gun fired both. Two methods are compared on guns
+cartridge cases. So, our main task is to decide whether the same gun fired both. Two methods are compared on guns
 that were never seen in training: a classical rotation-correlation baseline and a Siamese
 ResNet-18. This is a research exercise, not casework evidence.
 
