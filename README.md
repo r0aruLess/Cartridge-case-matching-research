@@ -1,12 +1,10 @@
 # gunmatch: matching cartridge cases to the gun that fired them
-
-Verification task: given 3D surface scans of the breech-face impressions on two fired
+In this project, we are given 3D surface scans of the breech-face impressions on two fired
 cartridge cases, decide whether the same gun fired both. Two methods are compared on guns
 that were never seen in training: a classical rotation-correlation baseline and a Siamese
 ResNet-18. This is a research exercise, not casework evidence.
 
 ## Summary
-
 - Data: 95 confocal scans from 11 Ruger P95 pistol slides (10 consecutively manufactured,
   plus one unrelated slide).
 - Baseline: masked cross-correlation with a rotation and shift search. AUC about 1.0 on a
